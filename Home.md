@@ -2,7 +2,7 @@ Welcome to the mistarille wiki!
 
 Mistarille is an authentication and authorization handler for any application. 
 
-Entities:
+# Entities:
 
 * User: Mistarille tenants
 * Project: User's projects
@@ -11,13 +11,15 @@ Entities:
 * Permission: Member's, Application's or Project's permission for a user
 * PermissionGroup: Grouped permission 
 
-Scenarios:
+# Scenarios:
 
-* User
+## User
 
 * User can **register**
 * User can **login**
 * User can **reset password**
+
+## Project
 
 * User can **create project**
 * User can **delete project**
@@ -27,6 +29,7 @@ Scenarios:
 * User can **show project applications**
 * User can **show project members**
 
+## Application
 * User can **create application** 
 * User can **delete application**
 * User can **rename application**
@@ -35,6 +38,7 @@ Scenarios:
 * User can **add application to project**
 * User can **remove application from project**
 
+## Member
 * User can **create member for project**
 * User can **delete member from project**
 * User can **update member for project**
@@ -42,6 +46,7 @@ Scenarios:
 * User can **show member details**
 * User can **show permissions and permission groups of member**
 
+## Permission
 * User can **create permission**
 * User can **delete permission**
 * User can **rename permission**
@@ -49,6 +54,7 @@ Scenarios:
 * User can **show permission detail**
 * User can **show who are using this permission**
 
+## Permission Group
 * User can **create permission group**
 * User can **delete permission group**
 * User can **rename permission group**
